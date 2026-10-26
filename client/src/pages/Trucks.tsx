@@ -9,9 +9,9 @@ export function Trucks() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'Chevy Silverado 1500 Truck Rental | The Van Rental',
+    title: 'Chevy Silverado Rental in Orange County | The Van Rental',
     description: 'Rent a 2022 Chevrolet Silverado 1500 LTZ in Southern California. 3.0L Duramax diesel, towing package, backup cameras, parking sensors. Book on Turo.',
-    canonical: 'https://www.thevanrental.com/trucks',
+    canonical: 'https://thevanrental.com/trucks',
   })
 
   const specs = t('trucks.specs', { returnObjects: true }) as { label: string; value: string }[]

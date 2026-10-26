@@ -20,7 +20,7 @@ export function MercedesGLEWhite() {
   useSEO({
     title: 'White Mercedes-Benz GLE 350 Rental | The Van Rental',
     description: 'Rent a white Mercedes-Benz GLE 350 in Southern California with a white leather interior, panoramic glass roof, ventilated and heated seats, premium audio, and ambient lighting.',
-    canonical: 'https://www.thevanrental.com/mercedes-gle-white',
+    canonical: 'https://thevanrental.com/mercedes-gle-white',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'Vehicle',
@@ -30,11 +30,13 @@ export function MercedesGLEWhite() {
       color: 'White exterior with white leather interior',
       vehicleTransmission: 'Automatic',
       image: [
-        'https://www.thevanrental.com/images/gle-white/exterior.jpg',
-        'https://www.thevanrental.com/images/gle-white/panorama.jpg',
-        'https://www.thevanrental.com/images/gle-white/interior.jpg',
+        'https://thevanrental.com/images/gle-white/exterior.jpg',
+        'https://thevanrental.com/images/gle-white/panorama.jpg',
+        'https://thevanrental.com/images/gle-white/interior.jpg',
       ],
-      url: 'https://www.thevanrental.com/mercedes-gle-white',
+      url: 'https://thevanrental.com/mercedes-gle-white',
+      mainEntityOfPage: 'https://thevanrental.com/mercedes-gle-white',
+      sameAs: TURO_LISTING,
     },
   })
 

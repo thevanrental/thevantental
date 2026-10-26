@@ -11,7 +11,7 @@ export function Sprinter() {
   useSEO({
     title: 'Mercedes Sprinter Van Rental Southern California | 9 Passenger',
     description: 'Rent a Mercedes-Benz Sprinter 9-passenger van in Southern California. Airport delivery, room for luggage and gear, and direct booking on Turo.',
-    canonical: 'https://www.thevanrental.com/sprinter',
+    canonical: 'https://thevanrental.com/sprinter',
   })
 
   const features = [

@@ -70,11 +70,34 @@ export function useSEO({ title, description, canonical, structuredData }: SEOPro
     // Structured data (JSON-LD)
     const existingScript = document.getElementById('page-structured-data')
     if (existingScript) existingScript.remove()
-    if (structuredData) {
+    const isHome = canonical === 'https://thevanrental.com/'
+    const breadcrumb = canonical && !isHome ? {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://thevanrental.com/' },
+        { '@type': 'ListItem', position: 2, name: title, item: canonical },
+      ],
+    } : undefined
+
+    let pageStructuredData: object | undefined = structuredData
+    if (breadcrumb) {
+      if (structuredData && Array.isArray((structuredData as { '@graph'?: object[] })['@graph'])) {
+        const graphData = structuredData as { '@context'?: string; '@graph': object[] }
+        pageStructuredData = { ...graphData, '@graph': [...graphData['@graph'], breadcrumb] }
+      } else if (structuredData) {
+        const { '@context': context = 'https://schema.org', ...entity } = structuredData as Record<string, unknown>
+        pageStructuredData = { '@context': context, '@graph': [entity, breadcrumb] }
+      } else {
+        pageStructuredData = { '@context': 'https://schema.org', '@graph': [breadcrumb] }
+      }
+    }
+
+    if (pageStructuredData) {
       const script = document.createElement('script')
       script.id = 'page-structured-data'
       script.type = 'application/ld+json'
-      script.textContent = JSON.stringify(structuredData)
+      script.textContent = JSON.stringify(pageStructuredData)
       document.head.appendChild(script)
     }
 

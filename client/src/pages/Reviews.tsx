@@ -28,7 +28,7 @@ export function Reviews() {
   useSEO({
     title: 'Customer Reviews | The Van Rental',
     description: 'Read selected five-star Turo guest feedback for The Van Rental, a 5.0 All-Star Host with 579 reviews and 638 trips.',
-    canonical: 'https://www.thevanrental.com/reviews',
+    canonical: 'https://thevanrental.com/reviews',
   })
 
   return (

@@ -12,8 +12,9 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Van Rental — Premium Vehicle Rentals in Southern California</title>
-    <meta name="description" content="Mercedes cargo vans, crew vans, GLC luxury SUVs, and 7-seat Highlander hybrid. Serving film crews, events, and executive travel in Southern California. Delivery to LAX, SNA, ONT." />
+    <title>Premium Vehicle Rental in Orange County | The Van Rental</title>
+    <meta name="description" content="Rent Mercedes-Benz SUVs and Sprinter vans, a Toyota Grand Highlander Hybrid, or a Chevrolet Silverado from Brea, Orange County. Airport delivery is available to SNA, LAX, LGB, and ONT." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
     <!-- GitHub Pages SPA routing fix -->
     <script>
@@ -34,32 +35,41 @@
     {
       "@context": "https://schema.org",
       "@type": ["AutoRental", "LocalBusiness"],
-      "@id": "https://www.thevanrental.com/#business",
+      "@id": "https://thevanrental.com/#business",
       "name": "The Van Rental",
       "alternateName": "Gavriloff LLC",
-      "url": "https://www.thevanrental.com",
-      "description": "Premium SUV, cargo van, passenger van, and truck rentals in Brea, Orange County, Los Angeles, and across Southern California, with airport delivery options.",
-      "image": "https://www.thevanrental.com/images/gle-front.jpg",
-      "logo": "https://www.thevanrental.com/images/logo.png",
+      "legalName": "Gavriloff LLC",
+      "url": "https://thevanrental.com",
+      "description": "Premium SUV, Mercedes-Benz Sprinter van, hybrid SUV, and pickup truck rentals based in Brea, Orange County, with delivery across Southern California.",
+      "image": [
+        "https://thevanrental.com/images/gle-front.jpg",
+        "https://thevanrental.com/images/crew.jpeg",
+        "https://thevanrental.com/images/silverado.jpeg"
+      ],
+      "logo": "https://thevanrental.com/images/logo.png",
       "priceRange": "$$",
       "telephone": "+13236107634",
       "email": "info@thevanrental.com",
       "address": {
         "@type": "PostalAddress",
+        "addressLocality": "Brea",
         "addressRegion": "CA",
+        "postalCode": "92821",
         "addressCountry": "US"
       },
       "areaServed": [
-        "Los Angeles",
-        "Orange County",
-        "Brea",
-        "Southern California"
+        { "@type": "City", "name": "Brea" },
+        { "@type": "AdministrativeArea", "name": "Orange County" },
+        { "@type": "City", "name": "Los Angeles" },
+        { "@type": "AdministrativeArea", "name": "Inland Empire" },
+        { "@type": "AdministrativeArea", "name": "Southern California" }
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "579",
-        "bestRating": "5"
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+13236107634",
+        "email": "info@thevanrental.com",
+        "contactType": "reservations",
+        "areaServed": "US-CA"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -67,7 +77,7 @@
         "itemListElement": [
           {
             "@type": "Offer",
-            "url": "https://www.thevanrental.com/mercedes-gle-white",
+            "url": "https://thevanrental.com/mercedes-gle-white",
             "itemOffered": {
               "@type": "Vehicle",
               "name": "White Mercedes-Benz GLE 350",
@@ -77,7 +87,7 @@
           },
           {
             "@type": "Offer",
-            "url": "https://www.thevanrental.com/mercedes-gle-2025",
+            "url": "https://thevanrental.com/mercedes-gle-2025",
             "itemOffered": {
               "@type": "Vehicle",
               "name": "2025 Mercedes-Benz GLE 350 4MATIC",
@@ -88,7 +98,7 @@
           },
           {
             "@type": "Offer",
-            "url": "https://www.thevanrental.com/mercedes-gle",
+            "url": "https://thevanrental.com/mercedes-gle",
             "itemOffered": {
               "@type": "Vehicle",
               "name": "2022 Mercedes-Benz GLE 350",
@@ -128,6 +138,17 @@
               "@type": "Product",
               "name": "Toyota Highlander Hybrid",
               "description": "7-seat hybrid SUV for large groups and extended trips."
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.upcar.ai/car/104504?deeplink=car",
+            "itemOffered": {
+              "@type": "Vehicle",
+              "name": "2023 Mercedes-Benz GLB 250",
+              "vehicleModelDate": "2023",
+              "vehicleConfiguration": "GLB 250",
+              "vehicleSeatingCapacity": 4
             }
           }
         ]

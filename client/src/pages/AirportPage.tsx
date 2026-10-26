@@ -12,24 +12,25 @@ export function AirportPage({ airport }: { airport: Airport }) {
   useSEO({
     title: `${airport.code} Airport Van Rental Delivery | The Van Rental`,
     description: `We deliver Mercedes Cargo Vans, Crew Vans, GLC & GLB SUVs, and Highlander Hybrids directly to ${airport.name} (${airport.code}). No counters, no shuttles — book on Turo and drive.`,
-    canonical: `https://www.thevanrental.com/airport-${airport.slug}`,
+    canonical: `https://thevanrental.com/airport-${airport.slug}`,
     structuredData: {
       '@context': 'https://schema.org',
-      '@type': 'AutoRental',
-      name: `The Van Rental — ${airport.code} Airport Delivery`,
-      url: `https://www.thevanrental.com/airport-${airport.slug}`,
-      telephone: '+13236107634',
-      email: 'info@thevanrental.com',
+      '@type': 'Service',
+      name: `${airport.code} airport vehicle rental delivery`,
+      url: `https://thevanrental.com/airport-${airport.slug}`,
+      provider: {
+        '@type': 'AutoRental',
+        '@id': 'https://thevanrental.com/#business',
+        name: 'The Van Rental',
+        url: 'https://thevanrental.com/',
+        telephone: '+13236107634',
+      },
       areaServed: {
         '@type': 'Airport',
         name: airport.name,
+        iataCode: airport.code,
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        reviewCount: '50',
-        bestRating: '5',
-      },
+      serviceType: 'Airport vehicle rental delivery',
     },
   })
 

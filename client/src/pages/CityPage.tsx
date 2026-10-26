@@ -12,30 +12,24 @@ export function CityPage({ city }: { city: City }) {
   useSEO({
     title: `Van Rental in ${city.name}, CA | Mercedes Vans, GLC & Highlander | The Van Rental`,
     description: `Rent a Mercedes Cargo Van, Crew Van, GLC SUV, or Highlander Hybrid in ${city.name}. Serving ${city.useCase} near ${city.landmark}. Delivery available near ${city.nearestAirport}.`,
-    canonical: `https://www.thevanrental.com/van-rental-${city.slug}`,
+    canonical: `https://thevanrental.com/van-rental-${city.slug}`,
     structuredData: {
       '@context': 'https://schema.org',
-      '@type': 'AutoRental',
-      name: `The Van Rental — ${city.name}`,
-      url: `https://www.thevanrental.com/van-rental-${city.slug}`,
-      telephone: '+13236107634',
-      email: 'info@thevanrental.com',
+      '@type': 'Service',
+      name: `Vehicle rental delivery in ${city.name}, CA`,
+      url: `https://thevanrental.com/van-rental-${city.slug}`,
+      provider: {
+        '@type': 'AutoRental',
+        '@id': 'https://thevanrental.com/#business',
+        name: 'The Van Rental',
+        url: 'https://thevanrental.com/',
+        telephone: '+13236107634',
+      },
       areaServed: {
         '@type': 'City',
         name: city.name,
       },
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: city.name,
-        addressRegion: 'CA',
-        addressCountry: 'US',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        reviewCount: '50',
-        bestRating: '5',
-      },
+      serviceType: 'Vehicle rental and delivery',
     },
   })
 

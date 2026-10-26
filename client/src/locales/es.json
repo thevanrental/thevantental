@@ -24,10 +24,10 @@
   },
   "home": {
     "hero": {
-      "location": "Los Ángeles · Sur de California",
-      "h1a": "Vehículos premium.",
-      "h1b": "Cuando más importa.",
-      "desc": "SUV Mercedes-Benz GLC y GLE para llegadas al aeropuerto, viajes ejecutivos, fines de semana familiares y recorridos por el Sur de California.",
+      "location": "Brea · Condado de Orange",
+      "h1a": "Alquiler de vehículos premium.",
+      "h1b": "Con sede en el Condado de Orange.",
+      "desc": "Alquiler de Mercedes-Benz GLC, GLE y Sprinter desde Brea, con entrega en aeropuertos del Condado de Orange y el Sur de California.",
       "silveradoBtn": "Silverado 1500"
     },
     "sprinter": {
@@ -268,11 +268,11 @@
     "h1b": "los profesionales necesitan.",
     "p1": "The Van Rental nació en torno a una idea: los vehículos que utilizan los equipos de cine, los organizadores de eventos y los viajeros de negocios merecen ser tan profesionales como el trabajo mismo.",
     "p2": "Operamos una flota seleccionada de furgonetas Mercedes — en configuraciones Cargo y Crew — junto con SUVs GLC de lujo y el Toyota Highlander híbrido de 7 plazas. Cada vehículo está impecablemente mantenido y presentado en condición de showroom.",
-    "p3": "Basados en el Sur de California. Con entrega en LAX, Aeropuerto John Wayne y Ontario International.",
+    "p3": "Con sede en Brea, Condado de Orange. Entrega en los aeropuertos John Wayne (SNA), LAX, Long Beach (LGB) y Ontario (ONT).",
     "stats": [
       { "num": "4+", "label": "Tipos de vehículos", "desc": "Cargo Van, Crew Van, GLC SUV, Highlander Híbrido" },
       { "num": "3", "label": "Aeropuertos servidos", "desc": "LAX, John Wayne (SNA), Ontario (ONT)" },
-      { "num": "5.0", "label": "Calificación en Google", "desc": "Constantemente mejor valorados por clientes de todos los sectores" }
+      { "num": "5.0", "label": "Calificación en Turo", "desc": "Calificación máxima constante en cientos de viajes" }
     ],
     "getInTouch": "Contactar",
     "viewFleet": "Ver nuestra flota"
@@ -283,7 +283,7 @@
     "phoneLbl": "Teléfono",
     "emailLbl": "Correo electrónico",
     "serviceAreaLbl": "Área de servicio",
-    "serviceAreaVal": "Sur de California",
+    "serviceAreaVal": "Brea · Condado de Orange · Sur de California",
     "airportDelivery": "Entrega en aeropuerto disponible",
     "form": {
       "h2": "Enviar un mensaje",
@@ -299,7 +299,7 @@
     }
   },
   "footer": {
-    "tagline": "Alquiler de vehículos premium para equipos de producción, eventos, viajes ejecutivos y más. Servicio en el Sur de California.",
+    "tagline": "Alquiler de vehículos premium con sede en Brea, Condado de Orange, y servicio en el Sur de California.",
     "fleetLbl": "Flota",
     "companyLbl": "Empresa",
     "serviceAreasLbl": "Zonas de servicio",

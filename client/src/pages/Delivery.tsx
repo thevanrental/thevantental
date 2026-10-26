@@ -13,7 +13,7 @@ export function Delivery() {
   useSEO({
     title: 'Where We Deliver — Airports & Cities | The Van Rental',
     description: 'The Van Rental delivers Mercedes vans, GLC & GLB SUVs, and Highlander Hybrids across Southern California — including LAX, ONT, SNA, and LGB airports, plus 19 cities in LA, Orange County, and the Inland Empire.',
-    canonical: 'https://www.thevanrental.com/delivery',
+    canonical: 'https://thevanrental.com/delivery',
   })
 
   return (

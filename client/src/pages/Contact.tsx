@@ -1,4 +1,4 @@
-import { ArrowRight, Mail, MapPin } from 'lucide-react'
+import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Nav } from '../components/Nav'
 import { Footer } from '../components/Footer'
@@ -10,11 +10,12 @@ export function Contact() {
   useSEO({
     title: 'Book a Vehicle | The Van Rental',
     description: 'Book a Mercedes van, SUV, hybrid, or truck in Southern California through our secure Turo listings. Check live availability, trip pricing, and vehicle details.',
-    canonical: 'https://www.thevanrental.com/contact',
+    canonical: 'https://thevanrental.com/contact',
   })
 
   const contactItems = [
     { icon: ArrowRight, label: 'Reservations', value: t('nav.bookOnTuro'), href: 'https://turo.com/us/en/host/14886572' },
+    { icon: Phone, label: t('contact.phoneLbl'), value: '(323) 610-7634', href: 'tel:+13236107634' },
     { icon: Mail, label: t('contact.emailLbl'), value: 'info@thevanrental.com', href: 'mailto:info@thevanrental.com' },
     { icon: MapPin, label: t('contact.serviceAreaLbl'), value: t('contact.serviceAreaVal'), href: '#' },
   ]

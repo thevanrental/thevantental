@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, Mail, Star } from 'lucide-react'
+import { ArrowRight, Mail, Phone, Star } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { CITIES } from '../data/cities'
 
@@ -15,12 +15,15 @@ export function Footer() {
             <p className="text-zinc-500 font-light max-w-sm mb-10 text-sm leading-relaxed">
               {t('footer.tagline')}
             </p>
-            <div className="flex flex-col sm:flex-row gap-6 text-sm font-medium">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-6 text-sm font-medium">
               <a href="https://turo.com/us/en/host/14886572" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-zinc-500 transition-colors">
                 <ArrowRight className="w-4 h-4" /> {t('nav.bookOnTuro')}
               </a>
               <a href="mailto:info@thevanrental.com" className="flex items-center gap-2 hover:text-zinc-500 transition-colors">
                 <Mail className="w-4 h-4" /> info@thevanrental.com
+              </a>
+              <a href="tel:+13236107634" className="flex items-center gap-2 hover:text-zinc-500 transition-colors">
+                <Phone className="w-4 h-4" /> (323) 610-7634
               </a>
             </div>
           </div>

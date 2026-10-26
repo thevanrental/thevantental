@@ -9,7 +9,7 @@ export function MercedesGLE() {
   useSEO({
     title: '2022 Mercedes-Benz GLE 350 Rental in Brea, CA | The Van Rental',
     description: 'Rent a 2022 Mercedes-Benz GLE 350 in Southern California. Five seats, Apple CarPlay, heated seats, sunroof, parking assistance, and a 360-degree camera.',
-    canonical: 'https://www.thevanrental.com/mercedes-gle',
+    canonical: 'https://thevanrental.com/mercedes-gle',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'Vehicle',
@@ -17,9 +17,15 @@ export function MercedesGLE() {
       vehicleModelDate: '2022',
       manufacturer: { '@type': 'Organization', name: 'Mercedes-Benz' },
       vehicleConfiguration: 'GLE 350',
-      seatingCapacity: 5,
+      vehicleSeatingCapacity: 5,
       fuelType: 'Premium gasoline',
-      url: 'https://www.thevanrental.com/mercedes-gle',
+      image: [
+        'https://thevanrental.com/images/gle-front.jpg',
+        'https://thevanrental.com/images/gle-rear.jpg',
+      ],
+      url: 'https://thevanrental.com/mercedes-gle',
+      mainEntityOfPage: 'https://thevanrental.com/mercedes-gle',
+      sameAs: TURO_URL,
     },
   })
 

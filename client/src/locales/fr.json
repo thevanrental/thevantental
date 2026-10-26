@@ -24,10 +24,10 @@
   },
   "home": {
     "hero": {
-      "location": "Los Angeles · Sud de la Californie",
-      "h1a": "Véhicules premium.",
-      "h1b": "Quand ça compte.",
-      "desc": "SUV Mercedes-Benz GLC et GLE pour les arrivées à l’aéroport, les déplacements professionnels, les week-ends en famille et les trajets en Californie du Sud.",
+      "location": "Brea · Comté d’Orange",
+      "h1a": "Location de véhicules premium.",
+      "h1b": "Basée dans le comté d’Orange.",
+      "desc": "Location de Mercedes-Benz GLC, GLE et Sprinter au départ de Brea, avec livraison aux aéroports du comté d’Orange et de Californie du Sud.",
       "silveradoBtn": "Silverado 1500"
     },
     "sprinter": {
@@ -268,11 +268,11 @@
     "h1b": "les professionnels ont besoin.",
     "p1": "The Van Rental a été créé autour d'une idée : les véhicules utilisés par les équipes de tournage, les équipes événementielles et les voyageurs d'affaires méritent d'être aussi professionnels que le travail lui-même.",
     "p2": "Nous exploitons une flotte sélectionnée de vans Mercedes — en configurations Cargo et Crew — aux côtés de SUVs GLC de luxe et du Toyota Highlander hybride 7 places. Chaque véhicule est impeccablement entretenu et présenté en état showroom.",
-    "p3": "Basés dans le Sud de la Californie. Livraison à LAX, l'aéroport John Wayne et Ontario International.",
+    "p3": "Basés à Brea, dans le comté d’Orange. Livraison aux aéroports John Wayne (SNA), LAX, Long Beach (LGB) et Ontario (ONT).",
     "stats": [
       { "num": "4+", "label": "Types de véhicules", "desc": "Cargo Van, Crew Van, GLC SUV, Highlander Hybride" },
       { "num": "3", "label": "Aéroports desservis", "desc": "LAX, John Wayne (SNA), Ontario (ONT)" },
-      { "num": "5.0", "label": "Note Google", "desc": "Constamment les mieux notés par des clients de tous les secteurs" }
+      { "num": "5.0", "label": "Note Turo", "desc": "Une note maximale constante sur des centaines de trajets" }
     ],
     "getInTouch": "Nous contacter",
     "viewFleet": "Voir notre flotte"
@@ -283,7 +283,7 @@
     "phoneLbl": "Téléphone",
     "emailLbl": "E-mail",
     "serviceAreaLbl": "Zone de service",
-    "serviceAreaVal": "Sud de la Californie",
+    "serviceAreaVal": "Brea · Comté d’Orange · Californie du Sud",
     "airportDelivery": "Livraison à l'aéroport disponible",
     "form": {
       "h2": "Envoyer un message",
@@ -299,7 +299,7 @@
     }
   },
   "footer": {
-    "tagline": "Location de véhicules premium pour équipes de production, événements, voyages d'affaires et plus encore. Au service du Sud de la Californie.",
+    "tagline": "Location de véhicules premium basée à Brea, dans le comté d’Orange, avec service en Californie du Sud.",
     "fleetLbl": "Flotte",
     "companyLbl": "Entreprise",
     "serviceAreasLbl": "Zones de service",

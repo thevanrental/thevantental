@@ -8,8 +8,8 @@ import { CITIES } from '../data/cities'
 
 const HOME_FAQS = [
   {
-    question: 'Where can I rent a Mercedes-Benz GLC or GLE in Southern California?',
-    answer: 'The Van Rental offers Mercedes-Benz GLC and GLE SUV rentals in Brea and serves Los Angeles, Orange County, and surrounding Southern California cities.',
+    question: 'Where is The Van Rental based?',
+    answer: 'The Van Rental is based in Brea, Orange County, California, and delivers vehicles across Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities.',
   },
   {
     question: 'Do you deliver vehicles to Southern California airports?',
@@ -17,15 +17,15 @@ const HOME_FAQS = [
   },
   {
     question: 'How do I book a vehicle?',
-    answer: 'Choose a vehicle on this site and continue to the linked Turo listing or our official Turo host profile to confirm current pricing and availability.',
+    answer: 'Choose a vehicle on this site and continue to its linked Turo or UpCar listing to confirm current pricing and availability.',
   },
   {
     question: 'What vehicles are available?',
-    answer: 'The fleet includes a 2025 Mercedes-Benz GLE 350 4MATIC, a white-on-white Mercedes-Benz GLE 350, additional Mercedes-Benz GLC SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.',
+    answer: 'The fleet includes Mercedes-Benz GLE, GLC, and GLB SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.',
   },
   {
     question: 'Is The Van Rental highly rated?',
-    answer: 'The Van Rental is operated by a Turo All-Star Host with a 5.0 rating, 579 reviews, and 638 completed trips as reported on our linked Turo host profile.',
+    answer: 'As shown on the linked Turo host profile in September 2026, The Van Rental is operated by a Turo All-Star Host with a 5.0 rating, 579 reviews, and 638 completed trips.',
   },
 ]
 
@@ -33,9 +33,9 @@ export function Home() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'The Van Rental — Premium Vehicle Rentals in Southern California',
-    description: 'Mercedes-Benz GLC and GLE premium SUV rentals for airport arrivals, executive travel, family weekends, and Southern California drives.',
-    canonical: 'https://www.thevanrental.com/',
+    title: 'Premium Vehicle Rental in Orange County | The Van Rental',
+    description: 'Rent Mercedes-Benz SUVs and Sprinter vans, a Toyota Grand Highlander Hybrid, or a Chevrolet Silverado from Brea, Orange County. Airport delivery is available to SNA, LAX, LGB, and ONT.',
+    canonical: 'https://thevanrental.com/',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -92,7 +92,7 @@ export function Home() {
           </div>
           <div className="absolute bottom-0 left-6 right-6 border-t border-white/20 py-5 flex items-center justify-between text-[10px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-white/65">
             <span>Mercedes-Benz GLE 350</span>
-            <span className="hidden sm:block">GLC · GLE · Southern California</span>
+            <span className="hidden sm:block">Brea · Orange County · Southern California</span>
           </div>
         </div>
       </section>

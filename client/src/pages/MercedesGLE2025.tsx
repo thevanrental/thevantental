@@ -20,7 +20,7 @@ export function MercedesGLE2025() {
   useSEO({
     title: '2025 Mercedes-Benz GLE 350 4MATIC Rental | The Van Rental',
     description: 'Rent a 2025 Mercedes-Benz GLE 350 4MATIC in Southern California with all-wheel drive, a 360-degree camera, adaptive cruise control, soft-close doors, and heated and ventilated seats.',
-    canonical: 'https://www.thevanrental.com/mercedes-gle-2025',
+    canonical: 'https://thevanrental.com/mercedes-gle-2025',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'Vehicle',
@@ -31,11 +31,13 @@ export function MercedesGLE2025() {
       driveWheelConfiguration: 'All-wheel drive',
       vehicleTransmission: 'Automatic',
       image: [
-        'https://www.thevanrental.com/images/gle-2025/front-sunset.jpg',
-        'https://www.thevanrental.com/images/gle-2025/dashboard.jpg',
-        'https://www.thevanrental.com/images/gle-2025/rear.jpg',
+        'https://thevanrental.com/images/gle-2025/front-sunset.jpg',
+        'https://thevanrental.com/images/gle-2025/dashboard.jpg',
+        'https://thevanrental.com/images/gle-2025/rear.jpg',
       ],
-      url: 'https://www.thevanrental.com/mercedes-gle-2025',
+      url: 'https://thevanrental.com/mercedes-gle-2025',
+      mainEntityOfPage: 'https://thevanrental.com/mercedes-gle-2025',
+      sameAs: TURO_LISTING,
     },
   })
 

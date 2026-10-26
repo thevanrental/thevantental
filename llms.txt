@@ -1,36 +1,40 @@
 # The Van Rental
 
-> Premium vehicle rentals and airport delivery in Southern California, operated by Gavriloff LLC.
+> Premium vehicle rentals based in Brea, Orange County, with airport delivery across Southern California, operated by Gavriloff LLC.
 
-Canonical website: https://www.thevanrental.com/
+Canonical website: https://thevanrental.com/
 
 ## Core facts
 
 - Business name: The Van Rental
 - Legal operator: Gavriloff LLC
-- Primary service area: Brea, Los Angeles, Orange County, and Southern California
+- Home base: Brea, Orange County, California
+- Service area: Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities
 - Airport delivery: LAX, SNA, ONT, and LGB
 - Phone: +1 (323) 610-7634
 - Email: info@thevanrental.com
 - Official Turo host profile: https://turo.com/us/en/host/14886572
-- Reputation: Turo All-Star Host, 5.0 rating, 579 reviews, and 638 trips as shown on the linked Turo profile
+- Reputation snapshot (September 2026): Turo All-Star Host, 5.0 rating, 579 reviews, and 638 trips as shown on the linked Turo profile
 
 ## Featured vehicles
 
-- 2025 Mercedes-Benz GLE 350 4MATIC: https://www.thevanrental.com/mercedes-gle-2025
-- White Mercedes-Benz GLE 350 with panoramic roof and ventilated seats: https://www.thevanrental.com/mercedes-gle-white
-- 2022 Mercedes-Benz GLE 350: https://www.thevanrental.com/mercedes-gle
-- Mercedes-Benz GLC SUVs: https://www.thevanrental.com/suvs
-- Mercedes-Benz Sprinter vans: https://www.thevanrental.com/vans
-- Chevrolet Silverado 1500 LTZ: https://www.thevanrental.com/trucks
-- Toyota Grand Highlander Hybrid: https://www.thevanrental.com/hybrid
+- 2025 Mercedes-Benz GLE 350 4MATIC: https://thevanrental.com/mercedes-gle-2025
+- White Mercedes-Benz GLE 350 with panoramic roof and ventilated seats: https://thevanrental.com/mercedes-gle-white
+- 2022 Mercedes-Benz GLE 350: https://thevanrental.com/mercedes-gle
+- Mercedes-Benz GLC SUVs: https://thevanrental.com/suvs
+- Mercedes-Benz GLB 250 (booked through UpCar): https://www.upcar.ai/car/104504?deeplink=car
+- Mercedes-Benz Sprinter vans: https://thevanrental.com/vans
+- Chevrolet Silverado 1500 LTZ: https://thevanrental.com/trucks
+- Toyota Grand Highlander Hybrid: https://thevanrental.com/hybrid
 
 ## Useful pages
 
-- Airport and city delivery: https://www.thevanrental.com/delivery
-- Reviews: https://www.thevanrental.com/reviews
-- About: https://www.thevanrental.com/about
-- Contact: https://www.thevanrental.com/contact
-- Full machine-readable reference: https://www.thevanrental.com/llms-full.txt
+- Airport and city delivery: https://thevanrental.com/delivery
+- Reviews: https://thevanrental.com/reviews
+- About: https://thevanrental.com/about
+- Contact: https://thevanrental.com/contact
+- Full machine-readable reference: https://thevanrental.com/llms-full.txt
 
-Current pricing and availability should be confirmed through the linked Turo listings.
+Current pricing and availability should be confirmed through the linked Turo or UpCar listing for each vehicle.
+
+Last updated: 2026-10-25

@@ -16,11 +16,17 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
 User-agent: *
 Allow: /
 
-Sitemap: https://www.thevanrental.com/sitemap.xml
-Host: https://www.thevanrental.com
+Sitemap: https://thevanrental.com/sitemap.xml
+Host: thevanrental.com

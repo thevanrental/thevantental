@@ -2,17 +2,17 @@
 
 ## Business identity
 
-The Van Rental is a Southern California vehicle-rental business operated by Gavriloff LLC. It provides premium SUVs, vans, a hybrid SUV, and a full-size pickup truck for airport arrivals, executive travel, family trips, productions, events, logistics, and longer California drives.
+The Van Rental is a vehicle-rental business based in Brea, Orange County, and operated by Gavriloff LLC. It provides premium SUVs, vans, a hybrid SUV, and a full-size pickup truck for airport arrivals, executive travel, family trips, productions, events, logistics, and longer California drives.
 
-- Website: https://www.thevanrental.com/
+- Website: https://thevanrental.com/
 - Phone: +1 (323) 610-7634
 - Email: info@thevanrental.com
 - Turo profile: https://turo.com/us/en/host/14886572
-- Host record: Turo All-Star Host, 5.0 rating, 579 reviews, 638 trips
+- Host record snapshot (September 2026): Turo All-Star Host, 5.0 rating, 579 reviews, 638 trips
 
 ## Geographic coverage
 
-The business serves Brea, Los Angeles, Orange County, the Inland Empire, and nearby Southern California communities. City pages on the website cover Los Angeles, Brea, Glendale, Irvine, Costa Mesa, Newport Beach, Anaheim, Santa Ana, Long Beach, Huntington Beach, Ontario, Tustin, Pasadena, Burbank, Santa Monica, Beverly Hills, Culver City, Inglewood, and Garden Grove.
+The business is based in Brea, Orange County, and serves Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities. City pages on the website cover Los Angeles, Brea, Glendale, Irvine, Costa Mesa, Newport Beach, Anaheim, Santa Ana, Long Beach, Huntington Beach, Ontario, Tustin, Pasadena, Burbank, Santa Monica, Beverly Hills, Culver City, Inglewood, and Garden Grove.
 
 Airport delivery is available for:
 
@@ -27,46 +27,52 @@ Airport delivery is available for:
 
 The 2025 Mercedes-Benz GLE 350 4MATIC is a premium all-wheel-drive SUV for airport arrivals, executive travel, family weekends, and longer Southern California drives. Features include a 360-degree surround-view camera, adaptive cruise control, soft-close doors, heated front seats, ventilated front seats, premium audio, and ambient interior lighting.
 
-Website: https://www.thevanrental.com/mercedes-gle-2025
+Website: https://thevanrental.com/mercedes-gle-2025
 Turo listing: https://turo.com/us/en/suv-rental/united-states/brea-ca/mercedes-benz/gle-class/3934466
 
 ### White Mercedes-Benz GLE 350
 
 The white-on-white Mercedes-Benz GLE 350 combines a white exterior and white leather cabin with a panoramic glass roof, ventilated and heated front seats, premium audio, ambient interior lighting, digital displays, navigation, and parking camera views. It is suited to airport arrivals, executive travel, family weekends, and longer Southern California drives.
 
-Website: https://www.thevanrental.com/mercedes-gle-white
+Website: https://thevanrental.com/mercedes-gle-white
 Turo listing: https://turo.com/us/en/suv-rental/united-states/brea-ca/mercedes-benz/gle-class/3925053
 
 ### 2022 Mercedes-Benz GLE 350
 
 The 2022 Mercedes-Benz GLE 350 is a five-seat premium midsize SUV suitable for airport arrivals, executive trips, family weekends, and longer drives. Listed features include automatic transmission, Apple CarPlay and Android Auto, heated seats, sunroof, parking assistance, and a 360-degree camera.
 
-Website: https://www.thevanrental.com/mercedes-gle
+Website: https://thevanrental.com/mercedes-gle
 Turo listing: https://turo.com/us/en/suv-rental/united-states/brea-ca/mercedes-benz/gle-class/3907726
 
 ### Mercedes-Benz GLC
 
 The Mercedes-Benz GLC is a compact premium SUV suited to business travel, airport pickup, client transport, city driving, and coastal weekends.
 
-Website: https://www.thevanrental.com/suvs
+Website: https://thevanrental.com/suvs
+
+### Mercedes-Benz GLB 250
+
+The Mercedes-Benz GLB 250 is available through UpCar. Current dates, pricing, and booking eligibility must be confirmed on the linked UpCar page.
+
+UpCar listing: https://www.upcar.ai/car/104504?deeplink=car
 
 ### Mercedes-Benz Sprinter vans
 
 Cargo and crew configurations are available for productions, events, equipment transport, logistics, group travel, and airport transfers. Van listings are kept in the dedicated Vans section.
 
-Website: https://www.thevanrental.com/vans
+Website: https://thevanrental.com/vans
 
 ### Chevrolet Silverado 1500 LTZ
 
 The 2022 Silverado is a full-size pickup with a 3.0L Duramax diesel engine, towing package, 360-degree cameras, parking sensors, and LTZ trim.
 
-Website: https://www.thevanrental.com/trucks
+Website: https://thevanrental.com/trucks
 
 ### Toyota Grand Highlander Hybrid
 
 A seven-seat hybrid SUV for families, larger groups, airport travel, and extended trips.
 
-Website: https://www.thevanrental.com/hybrid
+Website: https://thevanrental.com/hybrid
 
 ## Booking
 
@@ -88,4 +94,6 @@ The linked Turo profile identifies the operator as an All-Star Host with a 5.0 r
 
 ### Is availability guaranteed?
 
-No. Availability and prices change. The linked Turo vehicle page or host profile is the authoritative source for current booking details.
+No. Availability and prices change. The linked Turo or UpCar vehicle page is the authoritative source for current booking details.
+
+Last updated: 2026-10-25

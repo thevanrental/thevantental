@@ -31,9 +31,9 @@ export function Vans() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'Mercedes Vans — Cargo, Crew & 9-Passenger Sprinter | The Van Rental',
-    description: 'Rent a Mercedes Cargo Van, Crew Van, or 9-passenger Sprinter in Southern California. Add extras like paddle boards, Starlink, e-bikes, and coolers on Turo.',
-    canonical: 'https://www.thevanrental.com/vans',
+    title: 'Mercedes Sprinter & Cargo Van Rental in Orange County | The Van Rental',
+    description: 'Rent a Mercedes Cargo, Crew, or 9-passenger Sprinter van from Brea, Orange County. Airport delivery to SNA, LAX, LGB, and ONT.',
+    canonical: 'https://thevanrental.com/vans',
   })
 
   const vans = [

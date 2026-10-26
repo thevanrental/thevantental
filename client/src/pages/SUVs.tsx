@@ -20,9 +20,9 @@ export function SUVs() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'Mercedes GLC & GLE SUV Rental | The Van Rental',
-    description: 'Rent a Mercedes GLC or GLE SUV in Southern California. Premium vehicles for airport transfers, business travel, and family trips. Delivery to LAX, SNA, ONT.',
-    canonical: 'https://www.thevanrental.com/suvs',
+    title: 'Mercedes GLC & GLE Rental in Orange County | The Van Rental',
+    description: 'Rent a Mercedes-Benz GLC or GLE SUV from Brea, Orange County, for airport arrivals, business travel, family trips, and California drives.',
+    canonical: 'https://thevanrental.com/suvs',
   })
 
   const specs = t('suvs.specs', { returnObjects: true }) as string[]

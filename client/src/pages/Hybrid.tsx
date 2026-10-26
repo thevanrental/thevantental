@@ -9,9 +9,9 @@ export function Hybrid() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'Toyota Highlander Hybrid Rental — 7 Seats | The Van Rental',
+    title: 'Toyota Grand Highlander Hybrid Rental in Orange County | The Van Rental',
     description: 'Rent a 7-seat Toyota Highlander Hybrid in Southern California. Perfect for large groups, family road trips, and extended travel. Delivery to LAX, SNA, ONT.',
-    canonical: 'https://www.thevanrental.com/hybrid',
+    canonical: 'https://thevanrental.com/hybrid',
   })
 
   const specs = t('hybrid.specs', { returnObjects: true }) as string[]

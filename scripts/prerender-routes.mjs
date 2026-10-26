@@ -40,14 +40,14 @@ function extractBlocks(src, arrayName) {
 const cities = extractBlocks(citiesSrc);
 const airports = extractBlocks(airportsSrc);
 
-const BASE = 'https://www.thevanrental.com';
+const BASE = 'https://thevanrental.com';
 const OG_IMAGE = `${BASE}/images/crew.jpeg`;
 
 const staticRoutes = [
   {
     route: '/',
-    title: 'The Van Rental — Premium Vehicle Rentals in Southern California',
-    description: 'Mercedes-Benz GLC and GLE premium SUV rentals in Southern California, with airport delivery and direct Turo booking.',
+    title: 'Premium Vehicle Rental in Orange County | The Van Rental',
+    description: 'Mercedes-Benz GLC, GLE, and Sprinter rentals from Brea, Orange County, with airport delivery to SNA, LAX, LGB, and ONT.',
     ogImage: `${BASE}/images/gle-front.jpg`,
     structuredData: {
       '@context': 'https://schema.org',
@@ -64,11 +64,11 @@ const staticRoutes = [
           '@type': 'FAQPage',
           '@id': `${BASE}/#faq`,
           mainEntity: [
-            ['Where can I rent a Mercedes-Benz GLC or GLE in Southern California?', 'The Van Rental offers Mercedes-Benz GLC and GLE SUV rentals in Brea and serves Los Angeles, Orange County, and surrounding Southern California cities.'],
+            ['Where is The Van Rental based?', 'The Van Rental is based in Brea, Orange County, California, and delivers vehicles across Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities.'],
             ['Does The Van Rental deliver vehicles to Southern California airports?', 'Yes. Airport delivery is available for LAX, John Wayne Airport (SNA), Ontario International Airport (ONT), and Long Beach Airport (LGB).'],
-            ['How do I book a vehicle?', 'Choose a vehicle on thevanrental.com and continue to the linked Turo listing or the official Turo host profile to confirm current pricing and availability.'],
-            ['What vehicles are available?', 'The fleet includes a 2025 Mercedes-Benz GLE 350 4MATIC, a white-on-white Mercedes-Benz GLE 350, additional Mercedes-Benz GLC SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.'],
-            ['Is The Van Rental highly rated?', 'The Van Rental is operated by a Turo All-Star Host with a 5.0 rating, 579 reviews, and 638 completed trips as reported on the linked Turo host profile.'],
+            ['How do I book a vehicle?', 'Choose a vehicle on thevanrental.com and continue to its linked Turo or UpCar listing to confirm current pricing and availability.'],
+            ['What vehicles are available?', 'The fleet includes Mercedes-Benz GLE, GLC, and GLB SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.'],
+            ['Is The Van Rental highly rated?', 'As shown on the linked Turo host profile in September 2026, The Van Rental is operated by a Turo All-Star Host with a 5.0 rating, 579 reviews, and 638 completed trips.'],
           ].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
         },
       ],
@@ -76,20 +76,20 @@ const staticRoutes = [
   },
   {
     route: '/trucks',
-    title: 'Chevy Silverado 1500 Truck Rental | The Van Rental',
+    title: 'Chevy Silverado Rental in Orange County | The Van Rental',
     description: 'Rent a 2022 Chevrolet Silverado 1500 LTZ in Southern California. 3.0L Duramax diesel, towing package, backup cameras, parking sensors. Book on Turo.',
     ogImage: `${BASE}/images/silverado.jpeg`,
   },
   {
     route: '/vans',
-    title: 'Mercedes Vans — Cargo & Crew | The Van Rental',
-    description: 'Rent a Mercedes Cargo Van or Crew Van in Southern California. Cargo for logistics and equipment. Crew for film productions and events. Delivery to LAX, SNA, ONT.',
+    title: 'Mercedes Sprinter & Cargo Van Rental in Orange County | The Van Rental',
+    description: 'Rent a Mercedes Cargo, Crew, or 9-passenger Sprinter van from Brea, Orange County. Airport delivery to SNA, LAX, LGB, and ONT.',
     ogImage: `${BASE}/images/cargo.jpeg`,
   },
   {
     route: '/suvs',
-    title: 'Mercedes GLC & GLE SUV Rental | The Van Rental',
-    description: 'Rent a Mercedes GLC or GLE SUV in Southern California. Premium vehicles for airport transfers, business travel, and family trips.',
+    title: 'Mercedes GLC & GLE Rental in Orange County | The Van Rental',
+    description: 'Rent a Mercedes-Benz GLC or GLE SUV from Brea, Orange County, for airport arrivals, business travel, family trips, and California drives.',
     ogImage: `${BASE}/images/glcsilver.jpeg`,
   },
   {
@@ -112,7 +112,7 @@ const staticRoutes = [
   },
   {
     route: '/hybrid',
-    title: 'Toyota Highlander Hybrid Rental — 7 Seats | The Van Rental',
+    title: 'Toyota Grand Highlander Hybrid Rental in Orange County | The Van Rental',
     description: 'Rent a 7-seat Toyota Highlander Hybrid in Southern California. Perfect for large groups, family road trips, and extended travel. Delivery to LAX, SNA, ONT.',
     ogImage: `${BASE}/images/highlander.jpeg`,
   },
@@ -158,7 +158,7 @@ const cityRoutes = cities.map((c) => ({
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: `Van Rental in ${c.name}, CA`,
-    provider: { '@type': 'LocalBusiness', name: 'The Van Rental', url: BASE, telephone: '+13236107634' },
+    provider: { '@type': 'AutoRental', '@id': `${BASE}/#business`, name: 'The Van Rental', url: `${BASE}/`, telephone: '+13236107634' },
     areaServed: { '@type': 'City', name: c.name },
     serviceType: 'Vehicle rental and delivery',
     url: `${BASE}/van-rental-${c.slug}`,
@@ -175,7 +175,7 @@ const airportRoutes = airports.map((a) => ({
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: `${a.code} Airport Van Rental Delivery`,
-    provider: { '@type': 'LocalBusiness', name: 'The Van Rental', url: BASE, telephone: '+13236107634' },
+    provider: { '@type': 'AutoRental', '@id': `${BASE}/#business`, name: 'The Van Rental', url: `${BASE}/`, telephone: '+13236107634' },
     areaServed: { '@type': 'Airport', name: a.name, iataCode: a.code },
     serviceType: 'Airport vehicle rental delivery',
     url: `${BASE}/airport-${a.slug}`,
@@ -186,6 +186,31 @@ const allRoutes = [...staticRoutes, ...cityRoutes, ...airportRoutes];
 
 function escape(str) {
   return str.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function withBreadcrumb(structuredData, { route, title, canonical }) {
+  if (route === '/') return structuredData;
+
+  const currentUrl = canonical || `${BASE}${route}`;
+  const breadcrumb = {
+    '@type': 'BreadcrumbList',
+    '@id': `${currentUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/` },
+      { '@type': 'ListItem', position: 2, name: title, item: currentUrl },
+    ],
+  };
+
+  if (!structuredData) {
+    return { '@context': 'https://schema.org', '@graph': [breadcrumb] };
+  }
+
+  if (Array.isArray(structuredData['@graph'])) {
+    return { ...structuredData, '@graph': [...structuredData['@graph'], breadcrumb] };
+  }
+
+  const { '@context': context = 'https://schema.org', ...entity } = structuredData;
+  return { '@context': context, '@graph': [entity, breadcrumb] };
 }
 
 function injectMeta(html, { title, description, canonical, ogImage, route, structuredData }) {
@@ -207,6 +232,7 @@ function injectMeta(html, { title, description, canonical, ogImage, route, struc
     `<meta property="og:description" content="${safeDesc}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="The Van Rental" />`,
+    `<meta property="og:locale" content="en_US" />`,
     `<meta property="og:url" content="${safeCanonical}" />`,
     `<meta property="og:image" content="${safeOgImage}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
@@ -218,8 +244,9 @@ function injectMeta(html, { title, description, canonical, ogImage, route, struc
 
   html = html.replace('</head>', `    ${metaBlock}\n  </head>`);
 
-  if (structuredData) {
-    const json = JSON.stringify(structuredData).replace(/</g, '\\u003c');
+  const enrichedStructuredData = withBreadcrumb(structuredData, { route, title, canonical });
+  if (enrichedStructuredData) {
+    const json = JSON.stringify(enrichedStructuredData).replace(/</g, '\\u003c');
     html = html.replace('</head>', `    <script id="page-structured-data" type="application/ld+json">${json}</script>\n  </head>`);
   }
 

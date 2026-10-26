@@ -24,10 +24,10 @@
   },
   "home": {
     "hero": {
-      "location": "Los Angeles · Southern California",
-      "h1a": "Premium vehicles.",
-      "h1b": "When it matters.",
-      "desc": "Mercedes-Benz GLC and GLE SUVs for airport arrivals, executive travel, family weekends, and Southern California drives.",
+      "location": "Brea · Orange County",
+      "h1a": "Premium vehicle rentals.",
+      "h1b": "Based in Orange County.",
+      "desc": "Mercedes-Benz GLC, GLE, and Sprinter rentals from Brea, with airport delivery across Orange County and Southern California.",
       "silveradoBtn": "Silverado 1500"
     },
     "sprinter": {
@@ -268,11 +268,11 @@
     "h1b": "professionals need.",
     "p1": "The Van Rental was built around one idea: the vehicles used by film crews, event teams, and business travelers deserve to be as professional as the work itself.",
     "p2": "We operate a curated fleet of Mercedes vans — Cargo and Crew configurations — alongside GLC luxury SUVs and the 7-seat Toyota Highlander hybrid. Every vehicle is meticulously maintained and presented in showroom condition.",
-    "p3": "Based in Southern California. Delivering to LAX, John Wayne Airport, and Ontario International.",
+    "p3": "Based in Brea, Orange County. Delivering to John Wayne (SNA), LAX, Long Beach (LGB), and Ontario (ONT) airports.",
     "stats": [
       { "num": "4+", "label": "Vehicle types", "desc": "Cargo Van, Crew Van, GLC SUV, Highlander Hybrid" },
       { "num": "3", "label": "Airports served", "desc": "LAX, John Wayne (SNA), Ontario (ONT)" },
-      { "num": "5.0", "label": "Google rating", "desc": "Consistently top-rated by clients across industries" }
+      { "num": "5.0", "label": "Turo rating", "desc": "Consistently top-rated by renters across hundreds of trips" }
     ],
     "getInTouch": "Get in touch",
     "viewFleet": "View our fleet"
@@ -283,7 +283,7 @@
     "phoneLbl": "Phone",
     "emailLbl": "Email",
     "serviceAreaLbl": "Service Area",
-    "serviceAreaVal": "Southern California",
+    "serviceAreaVal": "Brea · Orange County · Southern California",
     "airportDelivery": "Airport Delivery Available",
     "form": {
       "h2": "Send a message",
@@ -299,7 +299,7 @@
     }
   },
   "footer": {
-    "tagline": "Premium vehicle rentals for production crews, events, executive travel, and beyond. Serving Southern California.",
+    "tagline": "Premium vehicle rentals based in Brea, Orange County, with service across Southern California.",
     "fleetLbl": "Fleet",
     "companyLbl": "Company",
     "serviceAreasLbl": "Service Areas",
