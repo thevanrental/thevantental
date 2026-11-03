@@ -78,6 +78,8 @@ Website: https://thevanrental.com/hybrid
 
 Visitors choose a vehicle on the website and follow the vehicle's Turo link or the official host profile. Current pricing, trip dates, eligibility, extras, and availability must be confirmed on Turo.
 
+Vehicle selection and airport delivery guide: https://thevanrental.com/rental-guide
+
 ## Frequently asked questions
 
 ### Where can someone rent a Mercedes-Benz GLC or GLE in Southern California?
@@ -96,4 +98,4 @@ The linked Turo profile identifies the operator as an All-Star Host with a 5.0 r
 
 No. Availability and prices change. The linked Turo or UpCar vehicle page is the authoritative source for current booking details.
 
-Last updated: 2026-10-25
+Last updated: 2026-11-03

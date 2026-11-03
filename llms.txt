@@ -29,6 +29,7 @@ Canonical website: https://thevanrental.com/
 
 ## Useful pages
 
+- Vehicle and airport delivery guide: https://thevanrental.com/rental-guide
 - Airport and city delivery: https://thevanrental.com/delivery
 - Reviews: https://thevanrental.com/reviews
 - About: https://thevanrental.com/about
@@ -37,4 +38,4 @@ Canonical website: https://thevanrental.com/
 
 Current pricing and availability should be confirmed through the linked Turo or UpCar listing for each vehicle.
 
-Last updated: 2026-10-25
+Last updated: 2026-11-03

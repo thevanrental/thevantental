@@ -18,12 +18,15 @@ import { Trucks } from './pages/Trucks'
 import { Sprinter } from './pages/Sprinter'
 import { ScrollToTop } from './components/ScrollToTop'
 import { ConversionTracking } from './components/ConversionTracking'
+import { WebMCP } from './components/WebMCP'
+import { RentalGuide } from './pages/RentalGuide'
 
 export function App() {
   return (
     <>
       <ScrollToTop />
       <ConversionTracking />
+      <WebMCP />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/vans" element={<Vans />} />
@@ -38,6 +41,7 @@ export function App() {
         <Route path="/about" element={<About />} />
         <Route path="/trucks" element={<Trucks />} />
         <Route path="/sprinter" element={<Sprinter />} />
+        <Route path="/rental-guide" element={<RentalGuide />} />
         {CITIES.map((city) => (
           <Route key={city.slug} path={`/van-rental-${city.slug}`} element={<CityPage city={city} />} />
         ))}

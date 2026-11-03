@@ -146,6 +146,18 @@ const staticRoutes = [
     description: 'Contact The Van Rental to book a Mercedes van, GLC SUV, or Highlander hybrid in Southern California. Call (323) 610-7634 or email info@thevanrental.com.',
     ogImage: OG_IMAGE,
   },
+  {
+    route: '/rental-guide',
+    title: 'How to Choose a Rental Vehicle in Orange County | The Van Rental',
+    description: 'Compare premium SUVs, Sprinter passenger and cargo vans, a hybrid seven-seat SUV, and a pickup truck. Based in Brea with delivery to SNA, LAX, LGB, and ONT.',
+    ogImage: `${BASE}/images/gle-2025/front-sunset.jpg`,
+    structuredData: {
+      '@context': 'https://schema.org', '@type': 'CollectionPage',
+      name: 'The Van Rental vehicle and airport delivery guide', url: `${BASE}/rental-guide`,
+      about: ['Vehicle rental in Orange County', 'Airport vehicle delivery', 'Mercedes-Benz SUV and Sprinter rental'],
+      provider: { '@id': `${BASE}/#business` },
+    },
+  },
 ];
 
 const cityRoutes = cities.map((c) => ({
@@ -268,8 +280,25 @@ for (const routeData of allRoutes) {
 
 console.log(`Prerendered ${count} route shells with unique meta tags into client-dist/`);
 
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allRoutes
-  .map(({ route }) => `  <url><loc>${BASE}${route}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>${route === '/' ? 'weekly' : 'monthly'}</changefreq></url>`)
+const routeImages = {
+  '/': ['/images/gle-front.jpg', '/images/mercedes-glb-2023-upcar.jpeg', '/images/crew2.jpeg'],
+  '/suvs': ['/images/gle-2025/front-sunset.jpg', '/images/gle-white/exterior.jpg', '/images/glcb.jpeg'],
+  '/vans': ['/images/cargo.jpeg', '/images/crew2.jpeg', '/images/sprinter-exterior.png'],
+  '/trucks': ['/images/silverado.jpeg', '/images/silverado-interior.jpeg'],
+  '/hybrid': ['/images/highlander.jpeg'],
+  '/mercedes-gle': ['/images/gle-front.jpg', '/images/gle-rear.jpg'],
+  '/mercedes-gle-2025': ['/images/gle-2025/front-sunset.jpg', '/images/gle-2025/driver-cabin.jpg'],
+  '/mercedes-gle-white': ['/images/gle-white/exterior.jpg', '/images/gle-white/panorama.jpg'],
+  '/sprinter': ['/images/sprinter-exterior.png', '/images/sprinter-interior.jpeg'],
+  '/rental-guide': ['/images/gle-2025/front-sunset.jpg', '/images/crew2.jpeg'],
+};
+
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${allRoutes
+  .map(({ route, ogImage }) => {
+    const images = routeImages[route] || (ogImage ? [ogImage.replace(BASE, '')] : []);
+    const imageXml = images.map((image) => `\n    <image:image><image:loc>${image.startsWith('http') ? image : `${BASE}${image}`}</image:loc></image:image>`).join('');
+    return `  <url><loc>${BASE}${route}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>${route === '/' ? 'weekly' : 'monthly'}</changefreq>${imageXml}</url>`;
+  })
   .join('\n')}\n</urlset>\n`;
 fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemap);
 process.exit(0);

@@ -48,6 +48,7 @@ export function Footer() {
               <Link to="/about" className="hover:text-zinc-500 transition-colors">{t('footer.aboutUs')}</Link>
               <Link to="/reviews" className="hover:text-zinc-500 transition-colors">{t('footer.reviews')}</Link>
               <Link to="/contact" className="hover:text-zinc-500 transition-colors">{t('footer.contact')}</Link>
+              <Link to="/rental-guide" className="hover:text-zinc-500 transition-colors">Rental guide</Link>
             </div>
           </div>
         </div>

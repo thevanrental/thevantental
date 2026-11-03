@@ -7,16 +7,21 @@ import './index.css'
 
 const root = document.getElementById('root')!
 
+function SavedLanguageLoader() {
+  React.useEffect(() => {
+    const savedLang = localStorage.getItem('lang')
+    if (savedLang && savedLang !== 'en') void i18n.changeLanguage(savedLang)
+  }, [])
+
+  return null
+}
+
 ReactDOM.hydrateRoot(
   root,
   <React.StrictMode>
     <BrowserRouter>
+      <SavedLanguageLoader />
       <App />
     </BrowserRouter>
   </React.StrictMode>,
 )
-
-const savedLang = localStorage.getItem('lang')
-if (savedLang && savedLang !== 'en') {
-  window.setTimeout(() => i18n.changeLanguage(savedLang), 0)
-}

@@ -16,6 +16,7 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
     { to: '/hybrid', label: t('nav.hybrid') },
     { to: '/trucks', label: t('nav.trucks') },
     { to: '/delivery', label: t('nav.delivery') },
+    { to: '/rental-guide', label: 'Guide' },
     { to: '/reviews', label: t('nav.reviews') },
     { to: '/about', label: t('nav.about') },
   ]
@@ -51,13 +52,19 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
           </div>
         </div>
 
-        <button className="lg:hidden p-2" onClick={() => setOpen(!open)}>
+        <button
+          className="lg:hidden p-2"
+          onClick={() => setOpen(!open)}
+          aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
+        >
           {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
       </div>
 
       {open && (
-        <div className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-zinc-100 px-6 py-6 flex flex-col gap-5">
+        <div id="mobile-navigation" className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-zinc-100 px-6 py-6 flex flex-col gap-5">
           {links.map(l => (
             <Link
               key={l.to}
