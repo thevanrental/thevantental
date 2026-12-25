@@ -1,13 +1,13 @@
 # The Van Rental
 
-> Premium vehicle rentals based in Brea, Orange County, with airport delivery across Southern California, operated by Gavriloff LLC.
+> Premium vehicle rentals based in Brea, Orange County, with airport delivery across Southern California, operated by Gavrilkoff LLC.
 
 Canonical website: https://thevanrental.com/
 
 ## Core facts
 
 - Business name: The Van Rental
-- Legal operator: Gavriloff LLC
+- Legal operator: Gavrilkoff LLC
 - Home base: Brea, Orange County, California
 - Service area: Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities
 - Airport delivery: LAX, SNA, ONT, and LGB

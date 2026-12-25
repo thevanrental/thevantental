@@ -9,8 +9,8 @@ export function About() {
   const { t } = useTranslation()
 
   useSEO({
-    title: 'About Us | The Van Rental — Gavriloff LLC',
-    description: 'The Van Rental by Gavriloff LLC. Premium vehicle rentals for film crews, event producers, and business travelers in Southern California.',
+    title: 'About Us | The Van Rental — Gavrilkoff LLC',
+    description: 'The Van Rental by Gavrilkoff LLC. Premium vehicle rentals for film crews, event producers, and business travelers in Southern California.',
     canonical: 'https://thevanrental.com/about',
   })
 

@@ -27,7 +27,7 @@
       "location": "Брея · Округ Оріндж",
       "h1a": "Оренда преміальних автомобілів.",
       "h1b": "Базуємося в окрузі Оріндж.",
-      "desc": "Оренда Mercedes-Benz GLC, GLE і Sprinter з Бреї з доставкою до аеропортів округу Оріндж і Південної Каліфорнії.",
+      "desc": "Орендуйте позашляховик Mercedes-Benz або фургон Sprinter у Gavrilkoff LLC у Бреї. Бронюйте в Костянтина на Turo із самовивозом або доставкою в аеропорт.",
       "silveradoBtn": "Silverado 1500"
     },
     "sprinter": {
@@ -304,7 +304,7 @@
     "companyLbl": "Компанія",
     "serviceAreasLbl": "Зони обслуговування",
     "vanRentalCity": "Оренда фургона у {{city}}",
-    "copyright": "© {{year}} The Van Rental. Усі права захищено. Gavriloff LLC",
+    "copyright": "© {{year}} The Van Rental. Усі права захищено. Gavrilkoff LLC",
     "rating": "5.0 у Google Reviews",
     "cargoVan": "Mercedes Cargo Van",
     "crewVan": "Mercedes Crew Van",

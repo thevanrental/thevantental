@@ -82,12 +82,16 @@ export function Home() {
               {t('home.hero.desc')}
             </p>
             <div className="flex flex-wrap items-center gap-3">
-              <Link to="/suvs" className="bg-[#df7748] text-white hover:bg-[#ca683c] transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center rounded-full">
-                Explore the GLE 350
+              <Link to="/vans" className="bg-[#df7748] text-white hover:bg-[#ca683c] transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center rounded-full">
+                {t('nav.vans')}
               </Link>
               <Link to="/suvs" className="border border-white/50 hover:border-white bg-black/10 hover:bg-white/10 transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center gap-2 rounded-full">
-                Explore the GLC <ArrowRight className="w-4 h-4" />
+                {t('nav.suvs')} <ArrowRight className="w-4 h-4" />
               </Link>
+              <a href="https://turo.com/us/en/host/14886572" target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3 h-12 text-sm font-semibold underline underline-offset-4">
+                {t('nav.bookOnTuro')} <ArrowRight className="w-4 h-4" />
+              </a>
             </div>
           </div>
           <div className="absolute bottom-0 left-6 right-6 border-t border-white/20 py-5 flex items-center justify-between text-[10px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-white/65">
@@ -245,7 +249,7 @@ export function Home() {
                   to="/suvs"
                   className="inline-flex items-center gap-2 bg-white text-zinc-950 hover:bg-white/85 transition-colors h-12 px-8 text-sm font-semibold group rounded-full"
                 >
-                  Explore the GLC <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  {t('nav.suvs')} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 <a
                   href="https://turo.com/us/en/suv-rental/united-states/brea-ca/mercedes-benz/glc-class/3262667"

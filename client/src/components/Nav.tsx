@@ -24,9 +24,12 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
   return (
     <header className={`${overlay ? 'absolute top-0 left-0 w-full text-white border-b border-white/15 bg-gradient-to-b from-black/55 to-transparent' : 'sticky top-0 bg-white/90 border-b border-zinc-100'} z-50 backdrop-blur-[2px]`}>
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <Link to="/" className="text-xl font-medium tracking-tight">THE VAN RENTAL</Link>
+        <Link to="/" className="flex flex-col shrink-0">
+          <span className="text-xl font-medium tracking-tight">THE VAN RENTAL</span>
+          <span className={`text-xs font-medium tracking-wide ${overlay ? 'text-white/90' : 'text-zinc-600'}`}>Gavrilkoff LLC</span>
+        </Link>
 
-        <nav className={`hidden lg:flex items-center gap-8 text-sm font-medium ${overlay ? 'text-white/65' : 'text-zinc-500'}`}>
+        <nav className={`hidden xl:flex items-center gap-5 text-sm font-medium ${overlay ? 'text-white/65' : 'text-zinc-500'}`}>
           {links.map(l => (
             <Link
               key={l.to}
@@ -38,7 +41,7 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-4">
+        <div className="hidden xl:flex items-center gap-4">
           <div className="flex flex-col items-center gap-1">
             <a
               href="https://turo.com/us/en/host/14886572"
@@ -53,7 +56,7 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
         </div>
 
         <button
-          className="lg:hidden p-2"
+          className="xl:hidden p-2"
           onClick={() => setOpen(!open)}
           aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={open}
@@ -64,7 +67,7 @@ export function Nav({ overlay = false }: { overlay?: boolean }) {
       </div>
 
       {open && (
-        <div id="mobile-navigation" className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-zinc-100 px-6 py-6 flex flex-col gap-5">
+        <div id="mobile-navigation" className="xl:hidden absolute top-20 left-0 w-full bg-white border-b border-zinc-100 px-6 py-6 flex flex-col gap-5">
           {links.map(l => (
             <Link
               key={l.to}
