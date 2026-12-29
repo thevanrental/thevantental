@@ -67,7 +67,7 @@ const staticRoutes = [
             ['Where is The Van Rental based?', 'The Van Rental is based in Brea, Orange County, California, and delivers vehicles across Orange County, Los Angeles, the Inland Empire, and nearby Southern California communities.'],
             ['Does The Van Rental deliver vehicles to Southern California airports?', 'Yes. Airport delivery is available for LAX, John Wayne Airport (SNA), Ontario International Airport (ONT), and Long Beach Airport (LGB).'],
             ['How do I book a vehicle?', 'Choose a vehicle on thevanrental.com and continue to its linked Turo or UpCar listing to confirm current pricing and availability.'],
-            ['What vehicles are available?', 'The fleet includes Mercedes-Benz GLE, GLC, and GLB SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.'],
+            ['What vehicles are available?', 'The fleet includes Mercedes-Benz Sprinter Cargo and Crew vans, GLE and GLC SUVs, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.'],
             ['Is The Van Rental highly rated?', 'As shown on the linked Turo host profile in September 2026, The Van Rental is operated by a Turo All-Star Host with a 5.0 rating, 579 reviews, and 638 completed trips.'],
           ].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
         },
@@ -226,6 +226,22 @@ function withBreadcrumb(structuredData, { route, title, canonical }) {
 }
 
 function injectMeta(html, { title, description, canonical, ogImage, route, structuredData }) {
+  // Match the homepage offer catalog to the featured vehicle.
+  if (route === '/') {
+    html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (_, json) => {
+      const business = JSON.parse(json);
+      const offers = business.hasOfferCatalog.itemListElement;
+      const cargo = offers.find(o => o.itemOffered.name === 'Mercedes Cargo Van');
+      cargo.url = 'https://turo.com/us/en/van-rental/united-states/brea-ca/mercedes-benz/sprinter-cargo/2546625';
+      cargo.itemOffered.name = 'Mercedes-Benz Sprinter Cargo';
+      cargo.itemOffered.image = BASE + '/images/cargo.jpeg';
+      business.hasOfferCatalog.itemListElement = [
+        cargo, ...offers.filter(o => o !== cargo && o.itemOffered.vehicleConfiguration !== 'GLB 250')
+      ];
+      return '<script type="application/ld+json">' + JSON.stringify(business) + '</script>';
+    });
+  }
+
   const canonicalHref = canonical || `${BASE}${route}`;
   const safeTitle = escape(title);
   const safeDesc = escape(description);
@@ -281,7 +297,7 @@ for (const routeData of allRoutes) {
 console.log(`Prerendered ${count} route shells with unique meta tags into client-dist/`);
 
 const routeImages = {
-  '/': ['/images/gle-front.jpg', '/images/mercedes-glb-2023-upcar.jpeg', '/images/crew2.jpeg'],
+  '/': ['/images/gle-front.jpg', '/images/cargo.jpeg', '/images/crew2.jpeg'],
   '/suvs': ['/images/gle-2025/front-sunset.jpg', '/images/gle-white/exterior.jpg', '/images/glcb.jpeg'],
   '/vans': ['/images/cargo.jpeg', '/images/crew2.jpeg', '/images/sprinter-exterior.png'],
   '/trucks': ['/images/silverado.jpeg', '/images/silverado-interior.jpeg'],

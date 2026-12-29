@@ -21,7 +21,7 @@ const HOME_FAQS = [
   },
   {
     question: 'What vehicles are available?',
-    answer: 'The fleet includes Mercedes-Benz GLE, GLC, and GLB SUVs, Mercedes-Benz Sprinter vans, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.',
+    answer: 'The fleet includes Mercedes-Benz Sprinter Cargo and Crew vans, GLE and GLC SUVs, a Chevrolet Silverado 1500 LTZ, and a Toyota Grand Highlander Hybrid.',
   },
   {
     question: 'Is The Van Rental highly rated?',
@@ -82,7 +82,10 @@ export function Home() {
               {t('home.hero.desc')}
             </p>
             <div className="flex flex-wrap items-center gap-3">
-              <Link to="/vans" className="bg-[#df7748] text-white hover:bg-[#ca683c] transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center rounded-full">
+              <a href="#cargo" className="bg-[#df7748] text-white hover:bg-[#ca683c] transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center rounded-full">
+                Sprinter Cargo
+              </a>
+              <Link to="/vans" className="border border-white/50 hover:border-white bg-black/10 hover:bg-white/10 transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center gap-2 rounded-full">
                 {t('nav.vans')}
               </Link>
               <Link to="/suvs" className="border border-white/50 hover:border-white bg-black/10 hover:bg-white/10 transition-colors h-14 px-8 text-sm font-semibold tracking-wide uppercase flex items-center gap-2 rounded-full">
@@ -101,36 +104,36 @@ export function Home() {
         </div>
       </section>
 
-      {/* Mercedes GLB — available through Upcar */}
-      <section className="bg-[#f2f1ef] border-b border-zinc-200">
+      {/* Featured Sprinter Cargo */}
+      <section id="cargo" className="bg-[#f2f1ef] border-b border-zinc-200">
         <div className="max-w-7xl mx-auto px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
           <div className="relative overflow-hidden aspect-[16/10] bg-zinc-200">
             <img
-              src="/images/mercedes-glb-2023-upcar.jpeg"
-              alt="White 2023 Mercedes-Benz GLB 250 available on Upcar in Brea, California"
+              src="/images/cargo.jpeg"
+              alt="Mercedes-Benz Sprinter Cargo van for rent in Brea, California"
               className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
           <div className="max-w-xl">
             <div className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#b85f37] mb-4">
-              Available now · Book on Upcar
+              Cargo van rental · Brea, CA
             </div>
             <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-[0.98] text-zinc-950 mb-5">
-              2023 Mercedes-Benz GLB 250
+              Mercedes-Benz Sprinter Cargo
             </h2>
             <p className="text-lg text-zinc-600 font-light leading-relaxed mb-6">
-              A compact premium SUV with four seats, an automatic transmission, and easy pickup in Brea. Select your dates and complete the reservation directly on Upcar.
+              Moving furniture or hauling equipment to a shoot? Pick up this diesel Sprinter in Brea. Its 170-inch wheelbase gives you extra room for long loads.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <a
-                href="https://www.upcar.ai/car/104504?deeplink=car"
+                href="https://turo.com/us/en/van-rental/united-states/brea-ca/mercedes-benz/sprinter-cargo/2546625"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-zinc-950 text-white hover:bg-[#df7748] transition-colors h-14 px-7 text-sm font-semibold uppercase tracking-wide rounded-full group"
               >
-                Book on Upcar <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                {t('nav.bookOnTuro')} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
-              <span className="text-xs text-zinc-500">You’ll continue to Upcar to choose dates and reserve.</span>
+              <span className="text-xs text-zinc-500">Check dates and pricing for this van.</span>
             </div>
           </div>
         </div>
